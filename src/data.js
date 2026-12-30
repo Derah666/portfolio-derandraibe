@@ -5,7 +5,7 @@ export const personalInfo = {
   location: "Madagascar",
   email: "derandraibetsiravaina@gmail.com",
   phone: "+261 34 05 985 07",
-  github: "https://github.com/yderah123",
+  github: "https://github.com/Derah666",
   linkedin: "",
   cv: "/cv/cv-derandraibe.pdf",
   availability: "Disponible pour missions freelance et collaborations",
@@ -49,7 +49,7 @@ export const projects = [
     features: ["Tableau de bord : produits actifs, ventes du jour, bénéfice estimé, alertes de stock", "Ventes des 7 derniers jours et top 5 des produits vendus", "Modules ventes, achats, stock, clients et fournisseurs", "Dépenses, caisse, rapports, utilisateurs et paramètres"],
     role: "Conception et développement individuel.",
     stack: ["PHP", "MySQL / SQLite", "JavaScript", "HTML", "CSS"],
-    image: "/images/shopmanager.jpg", demo: "", code: "https://github.com/yderah123", featured: true
+    image: "/images/shopmanager.jpg", demo: "", code: "https://github.com/Derah666", featured: true
   },
   {
     id: "gestion-commerciale", name: "Gestion commerciale", category: "Application web", type: "Projet personnel",
@@ -78,7 +78,7 @@ export const projects = [
     ],
     role: "Conception et développement individuel.",
     stack: ["PHP", "MySQL", "JavaScript", "Chart.js", "Bootstrap Icons", "CSS"],
-    image: "/images/gestion-paiements.jpg", demo: "", code: "https://github.com/yderah123", featured: true
+    image: "/images/gestion-paiements.jpg", demo: "", code: "https://github.com/Derah666", featured: true
   },
   {
     id: "Boutiques en ligne", name: "Numeriques BOUTIQUE", category: "E-commerce", type: "Projet personnel",
